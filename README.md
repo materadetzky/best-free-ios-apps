@@ -12,6 +12,10 @@ Welcome to my curated list of the absolute best, must-have free apps for iOS. Fi
 
 🌟 **Star this repository** if you find these recommendations helpful!
 
+**WARNING!! Because I am not monitoring these apps at all times, some may introduce ads and subscriptions. To cancel ads in some of these apps like Musicana, I have found a pretty good solution. Open the link above in Safari on the Apple device you want to apply the ad-blocker on, then scroll down and click on Download. Your phone will ask you if you want to download this "configuration profile", say Yes. Then go to Settings -> General -> VPN & Device management, find the profile (AdGuard over HTTPS) click it and then install. Adter that reopen settings and go back to the same menu and make sure that the profile's name is selected under the new DNS option. And that's it. YOu have sucessfully changed your default DNS to AdGuard's adblocker DNS which means that a lot of apps won't get ads now.**
+
+Link to configuration profile: https://barleybobs.github.io/encrypted-dns-configurator/?name=Adguard&addresses=2a10%3A50c0%3A%3Aad1%3Aff%0A2a10%3A50c0%3A%3Aad2%3Aff%0A94.140.14.14%0A94.140.15.15&template=https%3A%2F%2Fdns.adguard.com%2Fdns-query&type=doh
+
 ---
 
 ## 📌 App Directory
